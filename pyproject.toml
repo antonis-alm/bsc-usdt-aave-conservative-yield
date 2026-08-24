@@ -1,0 +1,10 @@
+[project]
+name = "bsc_usdt_aave_conservative_yield"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "almanak>=2.26.2rc1",
+]
+
+[tool.almanak.run]
+interval = 60

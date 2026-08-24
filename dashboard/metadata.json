@@ -1,0 +1,5 @@
+{
+  "display_name": "BSC Aave USDT Conservative Supply",
+  "description": "Tracks the configured USDT supply, idle reserve, Aave V3 supply state, and manual withdrawal semantics on BSC.",
+  "icon": "🏦"
+}

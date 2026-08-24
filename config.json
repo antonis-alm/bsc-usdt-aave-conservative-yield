@@ -1,0 +1,21 @@
+{
+  "chain": "bsc",
+  "protocol": "aave_v3",
+  "supply_token": "USDT",
+  "supply_token_address": "0x55d398326f99059ff775485246999027b3197955",
+  "supply_amount": "5.50",
+  "idle_reserve_amount": "0.56",
+  "min_supply_amount": "0.01",
+  "force_action": "",
+  "token_funding": [
+    {
+      "symbol": "USDT",
+      "address": "0x55d398326f99059ff775485246999027b3197955",
+      "amount": "6.06",
+      "amount_type": "usd"
+    }
+  ],
+  "anvil_funding": {
+    "0x55d398326f99059ff775485246999027b3197955": 6.06
+  }
+}
